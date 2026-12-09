@@ -25,7 +25,7 @@ export const SITE = {
    * slug = el «Enlace de tu agenda» que Nathalie activa en su panel (Mi perfil → Agenda en tu sitio web).
    */
   booking: {
-    apiUrl: 'https://backendcrmespacio.digitalidev.workers.dev',
+    apiUrl: 'https://florece-digitali3.vercel.app',
     slug: 'nathalie-vera',
     /** Clave pública de Cloudflare Turnstile (CAPTCHA). Vacía = sin CAPTCHA. */
     turnstileSiteKey: '0x4AAAAAAF2pLz5VDvfUeU67',
