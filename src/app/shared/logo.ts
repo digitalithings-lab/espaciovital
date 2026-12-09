@@ -7,18 +7,15 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'inline-flex items-center gap-2.5' },
   template: `
-    <svg viewBox="0 0 120 120" [attr.width]="size()" [attr.height]="size()" aria-hidden="true" class="shrink-0">
-      <path
-        d="M26 102 V58 A34 34 0 0 1 94 58 V102"
-        fill="none"
-        [attr.stroke]="inverse() ? '#9FD9C8' : 'var(--ev-forest-700)'"
-        stroke-width="9"
-        stroke-linecap="round"
-      />
-      <circle cx="60" cy="50" r="9" [attr.fill]="inverse() ? '#fce7f3' : '#c2185b'" />
-      <path d="M60 100 C42 97 33 80 41 66 C53 71 60 84 60 100 Z" [attr.fill]="inverse() ? '#fdba74' : '#f97316'" />
-      <path d="M60 100 C78 97 87 80 79 66 C67 71 60 84 60 100 Z" [attr.fill]="inverse() ? '#fb923c' : '#ea580c'" />
-    </svg>
+    <img
+      src="/brand/isotipo.png"
+      [attr.width]="size()"
+      [attr.height]="size()"
+      alt=""
+      aria-hidden="true"
+      class="shrink-0 object-contain"
+      [class]="inverse() ? 'rounded-lg bg-white/95 p-1' : ''"
+    />
     @if (withName()) {
       <span class="leading-none">
         <span class="block font-display text-[1.35rem] tracking-tight" [class]="inverse() ? 'text-white' : 'text-ink'">
